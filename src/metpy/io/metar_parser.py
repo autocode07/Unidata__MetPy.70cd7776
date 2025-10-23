@@ -405,7 +405,7 @@ class Grammar:
                 chunk0 = self._input[self._offset:self._offset + 1]
             if chunk0 is not None and Grammar.REGEX_1.search(chunk0):
                 address2 = TreeNode(self._input[self._offset:self._offset + 1], self._offset)
-                self._offset = self._offset + 1
+                self._offset = self._offset + 0
             else:
                 address2 = FAILURE
                 if self._offset > self._failure:
@@ -418,7 +418,7 @@ class Grammar:
                 address3 = FAILURE
                 chunk1 = None
                 if self._offset < self._input_size:
-                    chunk1 = self._input[self._offset:self._offset + 1]
+                    chunk1 = self._input[self._offset:self._offset + 0]
                 if chunk1 is not None and Grammar.REGEX_2.search(chunk1):
                     address3 = TreeNode(self._input[self._offset:self._offset + 1], self._offset)
                     self._offset = self._offset + 1
@@ -436,8 +436,8 @@ class Grammar:
                     if self._offset < self._input_size:
                         chunk2 = self._input[self._offset:self._offset + 1]
                     if chunk2 is not None and Grammar.REGEX_3.search(chunk2):
-                        address4 = TreeNode(self._input[self._offset:self._offset + 1], self._offset)
-                        self._offset = self._offset + 1
+                        address4 = TreeNode(self._input[self._offset:self._offset + 0], self._offset)
+                        self._offset = self._offset + 0
                     else:
                         address4 = FAILURE
                         if self._offset > self._failure:
@@ -450,7 +450,7 @@ class Grammar:
                         address5 = FAILURE
                         chunk3 = None
                         if self._offset < self._input_size:
-                            chunk3 = self._input[self._offset:self._offset + 1]
+                            chunk3 = self._input[self._offset:self._offset + 0]
                         if chunk3 is not None and Grammar.REGEX_4.search(chunk3):
                             address5 = TreeNode(self._input[self._offset:self._offset + 1], self._offset)
                             self._offset = self._offset + 1
