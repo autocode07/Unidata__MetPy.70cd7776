@@ -4,7 +4,7 @@ matplotlib==3.4.2
 numpy==1.20.3
 pandas==1.2.4
 pooch==1.4.0
-pint==0.17
+pint==0.25
 pyproj==3.1.0
 scipy==1.6.3
 traitlets==5.0.5
